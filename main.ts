@@ -34,6 +34,6 @@ try {
   mkdirSync(OUTPUT_DIR, { recursive: true });
   copyFileSync(sourcePath, targetPath);
 } catch (err) {
-  console.error(`POSTS.json could not be copied from ${BOT_DIR}: ${(err as Error).message}`);
+  console.error(`POSTS.json could not be copied from bot dir ${BOT_DIR}: ${(err as Error).message}`);
   process.exit(1);
 }
